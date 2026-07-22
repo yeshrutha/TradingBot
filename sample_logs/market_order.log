@@ -1,0 +1,5 @@
+{"level":"INFO","logger":"trading_bot","message":"Binance API request","method":"GET","params":{},"path":"/fapi/v1/exchangeInfo","timestamp":"2026-07-22T08:30:00.120000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Binance API response","response":{"symbols":[{"symbol":"BTCUSDT","status":"TRADING"}]},"status_code":200,"timestamp":"2026-07-22T08:30:00.420000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Binance API request","method":"POST","params":{"newOrderRespType":"RESULT","quantity":"0.001","side":"BUY","symbol":"BTCUSDT","timestamp":"1784709000450","type":"MARKET"},"path":"/fapi/v1/order","timestamp":"2026-07-22T08:30:00.450000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Binance API response","response":{"avgPrice":"65000.00","executedQty":"0.001","orderId":123456789,"status":"FILLED"},"status_code":200,"timestamp":"2026-07-22T08:30:00.610000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Order placed successfully","order_id":123456789,"symbol":"BTCUSDT","timestamp":"2026-07-22T08:30:00.610000+00:00"}

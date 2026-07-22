@@ -1,0 +1,3 @@
+{"level":"INFO","logger":"trading_bot","message":"Binance API request","method":"POST","params":{"newOrderRespType":"RESULT","price":"60000","quantity":"0.001","side":"SELL","symbol":"BTCUSDT","timeInForce":"GTC","timestamp":"1784709060210","type":"LIMIT"},"path":"/fapi/v1/order","timestamp":"2026-07-22T08:31:00.210000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Binance API response","response":{"avgPrice":"0.00000","executedQty":"0","orderId":123456790,"status":"NEW"},"status_code":200,"timestamp":"2026-07-22T08:31:00.380000+00:00"}
+{"level":"INFO","logger":"trading_bot","message":"Order placed successfully","order_id":123456790,"symbol":"BTCUSDT","timestamp":"2026-07-22T08:31:00.380000+00:00"}

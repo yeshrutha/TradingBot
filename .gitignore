@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+run.log
+logs/
+.pytest_cache/
+.coverage
+.agents/
